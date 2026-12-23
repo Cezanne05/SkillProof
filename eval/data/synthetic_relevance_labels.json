@@ -1,0 +1,80 @@
+{
+  "note": "SYNTHETIC pilot fixture only. Labels represent independently authored synthetic reviewer relevance scores (0-3) — NOT real hiring outcomes.",
+  "job": {
+    "title": "Junior Full-Stack Engineer",
+    "keywords": ["react", "sql", "rest apis", "postgresql", "typescript", "testing"],
+    "requirements": [
+      { "skill_slug": "react", "required_score": 75, "importance_weight": 3 },
+      { "skill_slug": "sql", "required_score": 70, "importance_weight": 3 },
+      { "skill_slug": "rest-apis", "required_score": 70, "importance_weight": 2 }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "cand_01",
+      "label": "Strong verified practical full-stack builder",
+      "resume_keywords": ["react", "sql"],
+      "skills": {
+        "react": { "score": 88, "coverage_pct": 85, "verification_status": "verified" },
+        "sql": { "score": 80, "coverage_pct": 85, "verification_status": "verified" },
+        "rest-apis": { "score": 76, "coverage_pct": 70, "verification_status": "verified" }
+      },
+      "independent_relevance_label": 3
+    },
+    {
+      "id": "cand_02",
+      "label": "Keyword-stuffed resume with unverified skills",
+      "resume_keywords": ["react", "sql", "rest apis", "postgresql", "typescript", "testing"],
+      "skills": {
+        "react": { "score": null, "coverage_pct": 0, "verification_status": "unverified" },
+        "sql": { "score": 40, "coverage_pct": 30, "verification_status": "unverified" },
+        "rest-apis": { "score": null, "coverage_pct": 0, "verification_status": "unverified" }
+      },
+      "independent_relevance_label": 0
+    },
+    {
+      "id": "cand_03",
+      "label": "Partial evidence (React strong, SQL gap, REST unverified)",
+      "resume_keywords": ["react", "sql"],
+      "skills": {
+        "react": { "score": 85, "coverage_pct": 85, "verification_status": "verified" },
+        "sql": { "score": 45, "coverage_pct": 70, "verification_status": "verified" },
+        "rest-apis": { "score": null, "coverage_pct": 0, "verification_status": "unverified" }
+      },
+      "independent_relevance_label": 2
+    },
+    {
+      "id": "cand_04",
+      "label": "Buzzword resume, only SQL verified weakly",
+      "resume_keywords": ["react", "sql", "rest apis", "postgresql", "typescript"],
+      "skills": {
+        "react": { "score": null, "coverage_pct": 0, "verification_status": "unverified" },
+        "sql": { "score": 52, "coverage_pct": 55, "verification_status": "verified" },
+        "rest-apis": { "score": null, "coverage_pct": 0, "verification_status": "unverified" }
+      },
+      "independent_relevance_label": 1
+    },
+    {
+      "id": "cand_05",
+      "label": "Modest resume wording, verified SQL + REST APIs",
+      "resume_keywords": ["sql", "rest apis"],
+      "skills": {
+        "react": { "score": 68, "coverage_pct": 55, "verification_status": "verified" },
+        "sql": { "score": 84, "coverage_pct": 100, "verification_status": "verified" },
+        "rest-apis": { "score": 78, "coverage_pct": 70, "verification_status": "verified" }
+      },
+      "independent_relevance_label": 3
+    },
+    {
+      "id": "cand_06",
+      "label": "Unverified claims across all three required skills",
+      "resume_keywords": ["react", "sql", "rest apis", "testing"],
+      "skills": {
+        "react": { "score": null, "coverage_pct": 0, "verification_status": "unverified" },
+        "sql": { "score": null, "coverage_pct": 0, "verification_status": "unverified" },
+        "rest-apis": { "score": null, "coverage_pct": 0, "verification_status": "unverified" }
+      },
+      "independent_relevance_label": 0
+    }
+  ]
+}

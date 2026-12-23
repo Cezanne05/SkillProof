@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend: FastAPI (Local Uvicorn)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--reload", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "APP_ENV": "development",
+        "PRIVATE_STORAGE_ROOT": "${workspaceFolder}/storage",
+        "CREDENTIAL_SIGNING_PRIVATE_KEY_PATH": "${workspaceFolder}/keys/ed25519_private.pem",
+        "CREDENTIAL_SIGNING_PUBLIC_KEY_PATH": "${workspaceFolder}/keys/ed25519_public.pem"
+      },
+      "jinja": true
+    },
+    {
+      "name": "Backend: Pytest Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}", "-v"],
+      "cwd": "${workspaceFolder}/backend"
+    },
+    {
+      "name": "Frontend: Next.js Dev",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "${workspaceFolder}/frontend",
+      "console": "integratedTerminal"
+    }
+  ]
+}
